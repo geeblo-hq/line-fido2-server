@@ -109,8 +109,6 @@ public class AndroidSafetyNetAttestationVerifier implements AttestationVerifier 
             signatureAlgorithm = Algorithm.RSA256((RSAPublicKey) publicKey, null);
         } else if (ALGORITHM_RS384.equals(algorithm)) {
             signatureAlgorithm = Algorithm.RSA384((RSAPublicKey) publicKey, null);
-        } else if (ALGORITHM_RS512.equals(algorithm)) {
-            signatureAlgorithm = Algorithm.RSA512((RSAPublicKey) publicKey, null);
         } else if (ALGORITHM_ES256.equals(algorithm)) {
             signatureAlgorithm = Algorithm.ECDSA256((ECPublicKey) publicKey, null);
         } else if (ALGORITHM_ES384.equals(algorithm)) {
